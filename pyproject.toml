@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-organizer-cli"
+version = "1.0.0"
+description = "Clean up a messy folder in one command - sorts files by type, with dry-run and undo"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jaypal Chauhan" }]
+requires-python = ">=3.9"
+keywords = ["files", "organizer", "cleanup", "downloads", "automation"]
+
+[project.scripts]
+file-organizer = "file_organizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["file_organizer*"]

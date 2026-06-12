@@ -18,24 +18,26 @@ so you can revert with `--undo`.
 
 ## Installation
 
-Requires Python 3.9+.
+Requires Python 3.9+. Install the latest packaged release directly:
 
 ```bash
-git clone https://github.com/jaypalchauhan/file-organizer.git
-cd file-organizer
+pip install https://github.com/jaypalchauhan/file-organizer/releases/download/v1.0.0/file_organizer_cli-1.0.0-py3-none-any.whl
 ```
+
+This gives you a `file-organizer` command. Or run straight from a clone with
+`python -m file_organizer` — no install needed.
 
 ## Usage
 
 ```bash
 # preview what would happen
-python -m file_organizer "C:\Users\you\Downloads" --dry-run
+file-organizer "C:\Users\you\Downloads" --dry-run
 
 # actually organize
-python -m file_organizer "C:\Users\you\Downloads"
+file-organizer "C:\Users\you\Downloads"
 
 # changed your mind? put everything back
-python -m file_organizer "C:\Users\you\Downloads" --undo
+file-organizer "C:\Users\you\Downloads" --undo
 ```
 
 Example output:
